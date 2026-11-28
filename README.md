@@ -1,7 +1,12 @@
-1. Tổng Quan Dự Án
-Đây là một ứng dụng phân tán (distributed application) cho phép tải xuống một tệp tin lớn bằng cách chia nhỏ nó thành các phần và tải các phần đó đồng thời từ nhiều máy chủ khác nhau. Sau khi tải xong, ứng dụng sẽ ghép các phần lại và tiến hành xác thực tính toàn vẹn của tệp tin để đảm bảo dữ liệu không bị lỗi hoặc can thiệp trong quá trình truyền tải.
-Mục Tiêu Chính:
-Tăng tốc độ tải xuống: Tận dụng băng thông từ nhiều nguồn (máy chủ) để tải các phần của file song song.
-Đảm bảo tính tin cậy: Xác minh xem file tải về có giống hoàn toàn với file gốc hay không thông qua thuật toán băm.
-Bài tập thực hành: Áp dụng các kiến thức về lập trình mạng, đa luồng và giao thức TCP vào một bài toán thực tế.
-Phương Châm: "Chia để trị, tải cho nhanh, kiểm tra cho chắc."
+# Distributed File Downloader
+
+A distributed file download application in Java built with Maven, enabling parallel chunk downloads from multiple servers, file reassembly, and integrity verification via hashing.
+
+## Key Objectives
+- **Parallel Speedup:** Download different file chunks concurrently across multiple servers to utilize aggregate bandwidth.
+- **Data Integrity:** Verify that the reassembled file matches the original file using cryptographic/hash checksums.
+- **Networking & Concurrency Practice:** Apply TCP sockets, multithreading, and distributed client–server coordination.
+
+## Project Structure
+- `pom.xml` — Maven build and dependency configuration
+- `src/` — Java source code for client coordination, multi-server chunk transfer, merging, and verification
